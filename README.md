@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:16263d,100:1d4ed8&amp;height=165&amp;section=header&amp;text=Kenny%20Zheng&amp;fontSize=42&amp;fontColor=f0f6fc&amp;fontAlignY=38&amp;animation=fadeIn">
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1e293b,50:1e3a8a,100:0284c7&amp;height=165&amp;section=header&amp;text=Kenny%20Zheng&amp;fontSize=42&amp;fontColor=ffffff&amp;fontAlignY=38&amp;animation=fadeIn">
-    <img alt="Kenny Zheng" width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1e293b,50:1e3a8a,100:0284c7&amp;height=165&amp;section=header&amp;text=Kenny%20Zheng&amp;fontSize=42&amp;fontColor=ffffff&amp;fontAlignY=38&amp;animation=fadeIn">
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117%2C50:16263d%2C100:1d4ed8&amp;height=165&amp;section=header&amp;text=Kenny%20Zheng&amp;fontSize=42&amp;fontColor=f0f6fc&amp;fontAlignY=38&amp;animation=fadeIn">
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1e293b%2C50:1e3a8a%2C100:0284c7&amp;height=165&amp;section=header&amp;text=Kenny%20Zheng&amp;fontSize=42&amp;fontColor=ffffff&amp;fontAlignY=38&amp;animation=fadeIn">
+    <img alt="Kenny Zheng" width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1e293b%2C50:1e3a8a%2C100:0284c7&amp;height=165&amp;section=header&amp;text=Kenny%20Zheng&amp;fontSize=42&amp;fontColor=ffffff&amp;fontAlignY=38&amp;animation=fadeIn">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=3200&amp;pause=1200&amp;color=79C0FF&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=36&amp;lines=Machine+Learning+%26+Federated+Clustering;Representation+Learning+%C2%B7+Privacy-Preserving+ML;Mathematical+Modeling+%C2%B7+Scientific+Computing">
