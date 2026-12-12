@@ -1,31 +1,3 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117%2C50:16263d%2C100:1d4ed8&amp;height=165&amp;section=header&amp;text=Kenny%20Zheng&amp;fontSize=42&amp;fontColor=f0f6fc&amp;fontAlignY=38&amp;animation=fadeIn">
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1e293b%2C50:1e3a8a%2C100:0284c7&amp;height=165&amp;section=header&amp;text=Kenny%20Zheng&amp;fontSize=42&amp;fontColor=ffffff&amp;fontAlignY=38&amp;animation=fadeIn">
-    <img alt="Kenny Zheng" width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1e293b%2C50:1e3a8a%2C100:0284c7&amp;height=165&amp;section=header&amp;text=Kenny%20Zheng&amp;fontSize=42&amp;fontColor=ffffff&amp;fontAlignY=38&amp;animation=fadeIn">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=3200&amp;pause=1200&amp;color=79C0FF&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=36&amp;lines=Machine+Learning+%26+Federated+Clustering;Representation+Learning+%C2%B7+Privacy-Preserving+ML;Mathematical+Modeling+%C2%B7+Scientific+Computing">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=3200&amp;pause=1200&amp;color=0969DA&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=36&amp;lines=Machine+Learning+%26+Federated+Clustering;Representation+Learning+%C2%B7+Privacy-Preserving+ML;Mathematical+Modeling+%C2%B7+Scientific+Computing">
-    <img alt="Machine Learning, Federated Clustering, and Mathematical Modeling" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=3200&amp;pause=1200&amp;color=0969DA&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=36&amp;lines=Machine+Learning+%26+Federated+Clustering;Representation+Learning+%C2%B7+Privacy-Preserving+ML;Mathematical+Modeling+%C2%B7+Scientific+Computing">
-  </picture>
-  <p>
-    <a href="https://github.com/guangzhounailong/cumcm2026"><img src="https://img.shields.io/badge/CUMCM%202026-Provincial%201st%20Prize-1d4ed8?style=flat-square&amp;labelColor=1e293b" alt="CUMCM 2026 Provincial First Prize"></a>
-    <a href="https://github.com/guangzhounailong?tab=repositories"><img src="https://img.shields.io/badge/Focus-ML%20%26%20Math%20Modeling-0f4c81?style=flat-square&amp;labelColor=1e293b" alt="Focus: ML and Math Modeling"></a>
-    <img src="https://komarev.com/ghpvc/?username=guangzhounailong&amp;label=Profile%20Views&amp;color=1f6feb&amp;style=flat-square" alt="Profile Views">
-  </p>
-</div>
-
-## About
-
-Hi, I'm **Kenny Zheng** (`@guangzhounailong`). I work at the intersection of **machine learning research**, **mathematical modeling**, and **scientific computing** — with an emphasis on rigorous problem formulation, reproducible experiments, and clear analytical writing.
-
-- **Representation Learning & Clustering** — Autoencoders (AE), Variational Autoencoders (VAE), K-Means, and Gaussian Mixture Models (GMM).
-- **Federated Learning & Privacy** — FedAvg under IID and Non-IID client partitions, federated clustering pipelines, differential privacy, and secure aggregation trade-offs.
-- **Mathematical Modeling & Numerical Simulation** — Finite Volume Method (FVM) for coupled PDEs, constrained Monte Carlo inference, hierarchical linear mixed-effects models, and mechanism design.
-
----
-
 ## Selected Projects
 
 <table>
